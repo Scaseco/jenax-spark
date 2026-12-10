@@ -83,11 +83,8 @@
 
     <scala.version>2.13.19-M1</scala.version>
     <scala.binary.version>2.13</scala.binary.version>
-    <scala.classifier>${scala.binary.version}</scala.classifier>
     <scala.version.suffix>_${scala.binary.version}</scala.version.suffix>
-    <semanticdb.version>4.10.1</semanticdb.version>
 
-    <flink.version>1.11.2</flink.version>
     <spark.version>4.2.1</spark.version>
     <!-- <spark.version>4.0.0-preview2</spark.version> -->
     <derby.version>10.17.1.0</derby.version>
@@ -101,52 +98,22 @@
     <kryo-serializers.version>0.45</kryo-serializers.version>
     <chill.version>0.10.0</chill.version>
     <chill-java.version>0.10.0</chill-java.version>
-    <scala-java8-compat.version>0.9.1</scala-java8-compat.version>
     <scala-parallel-collections.version>1.3.0</scala-parallel-collections.version>
     <scala-parser-combinators.version>1.2.0-RC2</scala-parser-combinators.version>
     <scala-xml.version>2.5.0</scala-xml.version>
     <libthrift.version>0.25.0</libthrift.version>
     <commons-lang3.version>3.21.0</commons-lang3.version>
     <commons-compress.version>1.28.0</commons-compress.version>
-    <jaxb-core.version>2.3.0.1</jaxb-core.version>
-    <jaxb-impl.version>2.4.0-b180830.0438</jaxb-impl.version>
     <picocli.version>4.7.7</picocli.version>
     <httpcore.version>4.4.16</httpcore.version>
     <univocity-parsers.version>2.9.0</univocity-parsers.version>
     <commons-codec.version>1.23.0</commons-codec.version>
-    <sparkbench.version>2.3.0_0.4.0</sparkbench.version>
-    <specs.version>1.4.3</specs.version>
     <jena-elephas-io.version>3.17.0</jena-elephas-io.version>
-    <graph-core.version>2.0.3</graph-core.version>
-    <graph-dot.version>2.0.0</graph-dot.version>
     <jgrapht-core.version>1.5.3</jgrapht-core.version>
-    <jgrapht-io.version>1.5.3</jgrapht-io.version>
-    <jgrapht-ext.version>1.5.3</jgrapht-ext.version>
-    <calcite-core.version>1.42.0</calcite-core.version>
-    <shapeless.version>2.4.0-M1</shapeless.version>
     <guice.version>4.2.3</guice.version>
-    <guice-assistedinject.version>4.2.3</guice-assistedinject.version>
-    <guice-multibindings.version>4.2.3</guice-multibindings.version>
-    <hermit.version>1.4.5.519</hermit.version>
-    <isolation-forest.version>3.2.14</isolation-forest.version>
-    <spark-gremlin.version>3.8.2</spark-gremlin.version>
     <junit.version>4.13.2</junit.version>
     <scalatest.version>3.3.0-SNAP4</scalatest.version>
-    <junit-4-12.version>3.3.0.0-SNAP2</junit-4-12.version>
-    <flexmark.version>0.64.8</flexmark.version>
-    <specs2-core.version>4.23.0</specs2-core.version>
-    <specs2-junit.version>4.23.0</specs2-junit.version>
-    <scala-logging.version>3.9.6</scala-logging.version>
-    <scopt.version>4.2.0</scopt.version>
-    <config.version>1.4.9</config.version>
-    <play.version>2.9.12</play.version>
-    <json.version>20180130</json.version>
-    <fastutil.version>8.5.19</fastutil.version>
-    <commons-rdf-jena.version>0.5.0-ser</commons-rdf-jena.version>
-    <scalaj-http.version>2.4.2</scalaj-http.version>
     <jsqlparser.version>4.9</jsqlparser.version>
-    <aws-java-sdk-s3.version>1.12.797</aws-java-sdk-s3.version>
-    <mysql-connector-java.version>8.0.33</mysql-connector-java.version>
 
     <!-- Javax -->
     <!-- <jersey.version>2.35</jersey.version> -->
@@ -156,9 +123,7 @@
 
     <hadoop.version>3.5.0</hadoop.version>
     <!-- <hadoop.version>2.8.5</hadoop.version> -->
-    <hadoop.common.version>${hadoop.version}</hadoop.common.version>
 
-    <jsr203hadoop.version>1.0.3</jsr203hadoop.version>
 
     <slf4j.version>2.1.0-alpha1</slf4j.version>
     <!-- <slf4j.version>1.7.36</slf4j.version> -->
@@ -168,15 +133,13 @@
 
     <!-- Our util projects (mainly maintained by Claus) -->
     <aksw.commons.version>0.9.13</aksw.commons.version>
-    <jena.version>6.2.0</jena.version>
+    <jena.version>6.4.0-SNAPSHOT</jena.version>
     <jenax.version>6.2.0-1-SNAPSHOT</jenax.version>
     <rmltk.version>6.2.0-1-SNAPSHOT</rmltk.version>
 
-    <rdf4j.version>3.7.7</rdf4j.version>
 
     <ver.netty>4.2.19.Final</ver.netty>
     <ver.jackson>2.22.4</ver.jackson>
-    <bsbm.version>3.1.10</bsbm.version>
 
     <!-- Jetty is pulled in from at least sparqlify - the current dep
     declarations
@@ -188,15 +151,11 @@
     <httpcomponents.version>4.5.14</httpcomponents.version>
 
 
-    <owlapi.version>5.5.1</owlapi.version>
 
-    <ontop.version>4.3.0-2</ontop.version>
-    <sparqlify.version>0.9.9-SNAPSHOT</sparqlify.version>
 
     <guava.version>32.1.3-jre</guava.version>
     <!--        <guava.version>14.0.1</guava.version>-->
 
-    <sansa.version>${project.version}</sansa.version>
     <!--
     <scalastyle.config.path>${project.basedir}/scalastyle-config.xml</scalastyle.config.path>-->
 
@@ -214,14 +173,12 @@
         -->
     <hadoop.deps.scope>compile</hadoop.deps.scope>
     <spark.deps.scope>compile</spark.deps.scope>
-    <flink.deps.scope>compile</flink.deps.scope>
 
     <maven-deploy-plugin.version>3.2.0</maven-deploy-plugin.version>
     <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
     <maven-source-plugin.version>3.4.0</maven-source-plugin.version>
     <maven-shade-plugin.version>3.6.2</maven-shade-plugin.version>
     <maven-javadoc-plugin.version>3.12.0</maven-javadoc-plugin.version>
-    <maven-release-plugin.version>3.0.1</maven-release-plugin.version>
     <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
     <maven-jar-plugin.version>3.5.1</maven-jar-plugin.version>
     <maven-enforcer-plugin.version>3.6.3</maven-enforcer-plugin.version>
@@ -978,6 +935,15 @@
 
   <dependencyManagement>
     <dependencies>
+      <!--
+        NOTE: several entries below are NOT declared by any module of this reactor, but
+        they pin versions of artifacts that arrive transitively (Hadoop/Spark/Jena stacks,
+        spark-testing-base's Spark extras like mllib/hive/graphx/streaming, the BOM
+        imports that supply versions for versionless module dependencies). Removing them
+        silently changes dependency resolution. Verify any deletion with a before/after
+        `mvn dependency:tree` diff - it must be empty.
+      -->
+
       <!-- Used in query layer apparently -->
       <dependency>
         <groupId>org.apache.jena</groupId>
@@ -1024,24 +990,6 @@
       </dependency>
 
       <!-- web server component for use with sparqlify in sansa-query -->
-      <dependency>
-        <groupId>org.aksw.jenax</groupId>
-        <artifactId>jenax-server-standalone</artifactId>
-        <version>${jenax.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>com.sun.xml.bind</groupId>
-            <artifactId>jaxb-impl</artifactId>
-          </exclusion>
-
-          <!-- <exclusion> <groupId>xml-apis</groupId>
-          <artifactId>xml-apis</artifactId>
-                        </exclusion> <exclusion> <groupId>org.eclipse.jetty</groupId>
-          <artifactId>jetty-xml</artifactId>
-                        </exclusion> -->
-        </exclusions>
-        <!-- <classifier>${scala.compat.version}</classifier> -->
-      </dependency>
 
       <dependency>
         <groupId>com.esotericsoftware</groupId>
@@ -1049,11 +997,6 @@
         <version>${kryo.version}</version>
       </dependency>
 
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-cmds-picocli_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
 
       <dependency>
         <groupId>net.sansa-stack</groupId>
@@ -1099,101 +1042,6 @@
         <version>${project.version}</version>
       </dependency>
 
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-spark-cli_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <!-- SANSA layers -->
-      <!-- RDF Layer -->
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-rdf-common_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-rdf-spark_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-rdf-flink_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <!-- OWL Layer -->
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-owl-spark_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-owl-flink_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <!-- Query Layer -->
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-query-spark_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-query-tests_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-query-flink_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <!-- Datalake Layer -->
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-datalake-spark_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <!-- Inference Layer -->
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-inference-common_2.12</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-inference-spark_2.12</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-inference-flink_2.12</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-
-      <!-- ML Layer -->
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-ml-spark_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>${project.groupId}</groupId>
-        <artifactId>sansa-ml-flink_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
 
       <!-- Fix for
       https://stackoverflow.com/questions/64453555/error-with-sansa-unable-to-create-rdd-from-nt-file -->
@@ -1240,17 +1088,7 @@
         <version>${scala.version}</version>
       </dependency>
 
-      <dependency>
-        <groupId>org.scala-lang</groupId>
-        <artifactId>scalap</artifactId>
-        <version>${scala.version}</version>
-      </dependency>
 
-      <dependency>
-        <groupId>org.scala-lang.modules</groupId>
-        <artifactId>scala-java8-compat${scala.version.suffix}</artifactId>
-        <version>${scala-java8-compat.version}</version>
-      </dependency>
 
       <dependency>
         <groupId>org.scala-lang.modules</groupId>
@@ -1293,15 +1131,6 @@
         <version>${commons-compress.version}</version>
       </dependency>
 
-      <!-- Datalake (used in sansa-query) -->
-      <!--
-            <dependency>
-                <groupId>${project.groupId}</groupId>
-                <artifactId>sansa-datalake-spark${scala.version.suffix}</artifactId>
-                <version>${project.version}</version>
-            </dependency>
-            -->
-
       <dependency>
         <groupId>org.aksw.commons</groupId>
         <artifactId>aksw-commons-bom</artifactId>
@@ -1318,20 +1147,6 @@
         <scope>import</scope>
       </dependency>
 
-      <!-- Added because otherwise the jar-with-dependencies won't work in
-      databricks -->
-      <dependency>
-        <groupId>com.sun.xml.bind</groupId>
-        <artifactId>jaxb-core</artifactId>
-        <version>${jaxb-core.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>com.sun.xml.bind</groupId>
-        <artifactId>jaxb-impl</artifactId>
-        <version>${jaxb-impl.version}</version>
-      </dependency>
-
       <!-- Mighty command line parsing framework -->
       <dependency>
         <groupId>info.picocli</groupId>
@@ -1339,15 +1154,7 @@
         <version>${picocli.version}</version>
       </dependency>
 
-      <!-- Java NIO wrapper for Hadoop -
-      https://github.com/damiencarol/jsr203-hadoop -->
-      <dependency>
-        <groupId>com.github.jsr203hadoop</groupId>
-        <artifactId>jsr203hadoop</artifactId>
-        <version>${jsr203hadoop.version}</version>
-      </dependency>
-
-      <!-- Http components -->
+      <!-- Http components (transitive pins) -->
       <dependency>
         <groupId>org.apache.httpcomponents</groupId>
         <artifactId>httpcore</artifactId>
@@ -1363,11 +1170,6 @@
         <version>${httpcomponents.version}</version>
       </dependency>
 
-      <dependency>
-        <groupId>org.apache.httpcomponents</groupId>
-        <artifactId>httpclient-cache</artifactId>
-        <version>${httpcomponents.version}</version>
-      </dependency>
 
 
       <dependency>
@@ -1539,65 +1341,7 @@
         </exclusions>
       </dependency>
 
-      <dependency>
-        <groupId>org.apache.hadoop</groupId>
-        <artifactId>hadoop-streaming</artifactId>
-        <version>${hadoop.version}</version>
-        <scope>${hadoop.deps.scope}</scope>
-        <exclusions>
-          <exclusion>
-            <groupId>javax.servlet</groupId>
-            <artifactId>servlet-api</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>com.sun.jersey</groupId>
-            <artifactId>jersey-core</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>com.sun.jersey</groupId>
-            <artifactId>jersey-server</artifactId>
-          </exclusion>
 
-          <exclusion>
-            <groupId>com.sun.jersey</groupId>
-            <artifactId>jersey-json</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>com.google.guava</groupId>
-            <artifactId>guava</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-
-      <dependency>
-        <groupId>org.apache.hadoop</groupId>
-        <artifactId>hadoop-hdfs</artifactId>
-        <version>${hadoop.version}</version>
-        <scope>${hadoop.deps.scope}</scope>
-        <exclusions>
-          <exclusion>
-            <groupId>javax.servlet</groupId>
-            <artifactId>servlet-api</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>com.sun.jersey</groupId>
-            <artifactId>jersey-core</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>com.sun.jersey</groupId>
-            <artifactId>jersey-server</artifactId>
-          </exclusion>
-
-          <exclusion>
-            <groupId>com.sun.jersey</groupId>
-            <artifactId>jersey-json</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>com.google.guava</groupId>
-            <artifactId>guava</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
 
       <dependency>
         <groupId>org.apache.hadoop</groupId>
@@ -1666,12 +1410,6 @@
         <scope>${spark.deps.scope}</scope>
       </dependency>
 
-      <dependency>
-        <groupId>org.apache.spark</groupId>
-        <artifactId>spark-streaming-kafka-0-10${scala.version.suffix}</artifactId>
-        <version>${spark.version}</version>
-        <scope>${spark.deps.scope}</scope>
-      </dependency>
 
       <dependency>
         <groupId>org.apache.spark</groupId>
@@ -1766,166 +1504,6 @@
         <version>${derby.version}</version>
       </dependency>
 
-      <!-- Spark-Bench -->
-      <dependency>
-        <groupId>com.ibm.sparktc.sparkbench</groupId>
-        <artifactId>sparkbench</artifactId>
-        <version>${sparkbench.version}</version>
-      </dependency>
-
-
-      <!-- FLINK -->
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-scala${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-streaming-scala${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-clients${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-gelly-scala${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-table-common</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-table-planner${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-table-planner-blink${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-table-api-scala${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-table-api-scala-bridge${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-      <!-- required since Flink 1.3 to custom Hadoop based input formats -->
-      <dependency>
-        <groupId>org.apache.flink</groupId>
-        <artifactId>flink-hadoop-compatibility${scala.version.suffix}</artifactId>
-        <version>${flink.version}</version>
-        <scope>${flink.deps.scope}</scope>
-      </dependency>
-
-      <!-- <dependency> -->
-      <!-- <groupId>org.apache.flink</groupId> -->
-      <!-- <artifactId>flink-shaded-hadoop</artifactId> -->
-      <!-- <version>${flink.version}</version> -->
-      <!-- <type>pom</type> -->
-      <!-- </dependency> -->
-
-
-      <!-- SANSA RDF -->
-      <dependency>
-        <groupId>org.specs</groupId>
-        <artifactId>specs</artifactId>
-        <version>${specs.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>org.scalatest</groupId>
-            <artifactId>scalatest</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-
-      <!-- Ontop -->
-      <dependency>
-        <groupId>net.sansa-stack.thirdparty.it.unibz.inf.ontop</groupId>
-        <artifactId>ontop-owlapi</artifactId>
-        <version>${ontop.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>ch.qos.logback</groupId>
-            <artifactId>logback-classic</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-      <dependency>
-        <groupId>net.sansa-stack.thirdparty.it.unibz.inf.ontop</groupId>
-        <artifactId>ontop-system-sql-owlapi</artifactId>
-        <version>${ontop.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>ch.qos.logback</groupId>
-            <artifactId>logback-classic</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-      <dependency>
-        <groupId>net.sansa-stack.thirdparty.it.unibz.inf.ontop</groupId>
-        <artifactId>ontop-rdb</artifactId>
-        <version>${ontop.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>ch.qos.logback</groupId>
-            <artifactId>logback-classic</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-
-      <!-- Sparqlify -->
-      <dependency>
-        <groupId>org.aksw.sparqlify</groupId>
-        <artifactId>sparqlify-core</artifactId>
-        <version>${sparqlify.version}</version>
-        <exclusions>
-          <!-- <exclusion> <groupId>cglib</groupId>
-          <artifactId>cglib</artifactId>
-                        </exclusion> -->
-          <exclusion>
-            <groupId>net.postgis</groupId>
-            <artifactId>postgis-jdbc</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>org.aksw.sparqlify</groupId>
-            <artifactId>sparqlify-tests</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>org.apache.hive</groupId>
-            <artifactId>hive-jdbc</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>org.springframework.batch</groupId>
-            <artifactId>spring-batch-infrastructure</artifactId>
-          </exclusion>
-          <!-- <exclusion>
-                        <groupId>commons-codec</groupId>
-                        <artifactId>commons-codec</artifactId>
-                    </exclusion> -->
-        </exclusions>
-      </dependency>
-
-
       <!-- Apache JENA 3.x -->
       <dependency>
         <groupId>org.apache.jena</groupId>
@@ -1952,11 +1530,6 @@
         <version>${jena-elephas-io.version}</version>
       </dependency>
 
-      <dependency>
-        <groupId>org.apache.jena</groupId>
-        <artifactId>jena-fuseki-server</artifactId>
-        <version>${jena.version}</version>
-      </dependency>
 
       <dependency>
         <groupId>org.apache.jena</groupId>
@@ -1972,29 +1545,9 @@
 
       <!-- Graph API -->
       <dependency>
-        <groupId>org.scala-graph</groupId>
-        <artifactId>graph-core${scala.version.suffix}</artifactId>
-        <version>${graph-core.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.scala-graph</groupId>
-        <artifactId>graph-dot${scala.version.suffix}</artifactId>
-        <version>${graph-dot.version}</version>
-      </dependency>
-      <dependency>
         <groupId>org.jgrapht</groupId>
         <artifactId>jgrapht-core</artifactId>
         <version>${jgrapht-core.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.jgrapht</groupId>
-        <artifactId>jgrapht-io</artifactId>
-        <version>${jgrapht-io.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.jgrapht</groupId>
-        <artifactId>jgrapht-ext</artifactId>
-        <version>${jgrapht-ext.version}</version>
       </dependency>
       <!--			<dependency>-->
       <!--				<groupId>org.gephi</groupId>-->
@@ -2002,126 +1555,14 @@
       <!--				<version>0.9.2</version>-->
       <!--			</dependency>-->
 
-      <!-- Apache Calcite -->
-      <dependency>
-        <groupId>org.apache.calcite</groupId>
-        <artifactId>calcite-core</artifactId>
-        <version>${calcite-core.version}</version>
-      </dependency>
-
-      <!-- Shapeless lib -->
-      <dependency>
-        <groupId>com.chuusai</groupId>
-        <artifactId>shapeless${scala.version.suffix}</artifactId>
-        <version>${shapeless.version}</version>
-      </dependency>
-
-      <!-- OWL API -->
-      <dependency>
-        <groupId>net.sourceforge.owlapi</groupId>
-        <artifactId>owlapi-api</artifactId>
-        <version>${owlapi.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>net.sourceforge.owlapi</groupId>
-        <artifactId>owlapi-apibinding</artifactId>
-        <version>${owlapi.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>net.sourceforge.owlapi</groupId>
-        <artifactId>owlapi-impl</artifactId>
-        <version>${owlapi.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>net.sourceforge.owlapi</groupId>
-        <artifactId>owlapi-parsers</artifactId>
-        <version>${owlapi.version}</version>
-      </dependency>
-
       <dependency>
         <groupId>com.google.inject</groupId>
         <artifactId>guice</artifactId>
         <version>${guice.version}</version>
       </dependency>
-      <dependency>
-        <groupId>com.google.inject.extensions</groupId>
-        <artifactId>guice-assistedinject</artifactId>
-        <version>${guice-assistedinject.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>com.google.inject.extensions</groupId>
-        <artifactId>guice-multibindings</artifactId>
-        <version>${guice-multibindings.version}</version>
-      </dependency>
 
-      <dependency>
-        <groupId>net.sourceforge.owlapi</groupId>
-        <artifactId>org.semanticweb.hermit</artifactId>
-        <version>${hermit.version}</version>
-        <exclusions>
-          <exclusion>
-            <groupId>org.codehaus.woodstox</groupId>
-            <artifactId>woodstox-core-asl</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>net.sourceforge.owlapi</groupId>
-            <artifactId>owlapi-distribution</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
-
-      <!-- Isolation Forest -->
-      <dependency>
-        <groupId>com.linkedin.isolation-forest</groupId>
-        <artifactId>isolation-forest_3.5.1_2.13</artifactId>
-        <version>${isolation-forest.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>org.apache.tinkerpop</groupId>
-        <artifactId>spark-gremlin</artifactId>
-        <version>${spark-gremlin.version}</version>
-        <exclusions>
-          <!-- Conflicts with netty from hadoop-yarn -->
-          <exclusion>
-            <groupId>io.netty</groupId>
-            <artifactId>netty</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>org.apache.hadoop</groupId>
-            <artifactId>hadoop-client</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>org.apache.spark</groupId>
-            <artifactId>spark-core_2.12</artifactId>
-          </exclusion>
-          <exclusion>
-            <groupId>org.scala-lang.modules</groupId>
-            <artifactId>scala-xml_2.12</artifactId>
-          </exclusion>
-        </exclusions>
-      </dependency>
 
       <!-- Test -->
-      <!-- <dependency> -->
-      <!-- <groupId>org.specs</groupId> -->
-      <!-- <artifactId>specs</artifactId> -->
-      <!-- <version>1.2.5</version> -->
-      <!-- <exclusions> -->
-      <!-- <exclusion> -->
-      <!-- <groupId>org.scalatest</groupId> -->
-      <!-- <artifactId>scalatest</artifactId> -->
-      <!-- </exclusion> -->
-      <!-- </exclusions> -->
-      <!-- </dependency> -->
-
-      <!-- Benchmarking BSBM -->
-      <dependency>
-        <groupId>org.aksw.bsbm</groupId>
-        <artifactId>bsbm-core</artifactId>
-        <version>${bsbm.version}</version>
-        <scope>test</scope>
-      </dependency>
 
       <dependency>
         <groupId>junit</groupId>
@@ -2133,16 +1574,6 @@
         <groupId>org.scalatest</groupId>
         <artifactId>scalatest${scala.version.suffix}</artifactId>
         <version>${scalatest.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.scalatestplus</groupId>
-        <artifactId>junit-4-12${scala.version.suffix}</artifactId>
-        <version>${junit-4-12.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>com.vladsch.flexmark</groupId>
-        <artifactId>flexmark-all</artifactId>
-        <version>${flexmark.version}</version>
       </dependency>
 
       <!--            <dependency>-->
@@ -2168,65 +1599,12 @@
       <!--            </dependency>-->
 
 
-      <dependency>
-        <groupId>org.specs2</groupId>
-        <artifactId>specs2-core${scala.version.suffix}</artifactId>
-        <version>${specs2-core.version}</version>
-        <scope>test</scope>
-      </dependency>
-      <dependency>
-        <groupId>org.specs2</groupId>
-        <artifactId>specs2-junit${scala.version.suffix}</artifactId>
-        <version>${specs2-junit.version}</version>
-        <scope>test</scope>
-      </dependency>
-
-      <!-- Logging -->
-      <dependency>
-        <groupId>com.typesafe.scala-logging</groupId>
-        <artifactId>scala-logging${scala.version.suffix}</artifactId>
-        <version>${scala-logging.version}</version>
-      </dependency>
 
       <!-- Guava -->
       <dependency>
         <groupId>com.google.guava</groupId>
         <artifactId>guava</artifactId>
         <version>${guava.version}</version>
-      </dependency>
-
-      <!-- Scopt -->
-      <dependency>
-        <groupId>com.github.scopt</groupId>
-        <artifactId>scopt${scala.version.suffix}</artifactId>
-        <version>${scopt.version}</version>
-      </dependency>
-
-      <!-- Config API -->
-      <dependency>
-        <groupId>com.typesafe</groupId>
-        <artifactId>config</artifactId>
-        <version>${config.version}</version>
-      </dependency>
-
-      <!-- Play -->
-      <dependency>
-        <groupId>com.typesafe.play</groupId>
-        <artifactId>play${scala.version.suffix}</artifactId>
-        <version>${play.version}</version>
-      </dependency>
-
-      <!-- JSON -->
-      <dependency>
-        <groupId>org.json</groupId>
-        <artifactId>json</artifactId>
-        <version>${json.version}</version>
-      </dependency>
-
-      <dependency>
-        <groupId>it.unimi.dsi</groupId>
-        <artifactId>fastutil</artifactId>
-        <version>${fastutil.version}</version>
       </dependency>
 
       <!-- FasterXML -->
@@ -2247,16 +1625,6 @@
         <type>pom</type>
       </dependency>
 
-      <!--
-            <dependency>
-                <groupId>org.apache.logging.log4j</groupId>
-                <artifactId>log4j-bom</artifactId>
-                <version>${log4j.version}</version>
-                <scope>import</scope>
-                <type>pom</type>
-            </dependency>
-            -->
-
       <dependency>
         <groupId>org.slf4j</groupId>
         <artifactId>slf4j-ext</artifactId>
@@ -2269,107 +1637,20 @@
         </exclusions>
       </dependency>
 
-      <dependency>
-        <groupId>org.eclipse.rdf4j</groupId>
-        <artifactId>rdf4j-queryparser-sparql</artifactId>
-        <version>${rdf4j.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.eclipse.rdf4j</groupId>
-        <artifactId>rdf4j-repository-api</artifactId>
-        <version>${rdf4j.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.eclipse.rdf4j</groupId>
-        <artifactId>rdf4j-sail-memory</artifactId>
-        <version>${rdf4j.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.eclipse.rdf4j</groupId>
-        <artifactId>rdf4j-repository-sail</artifactId>
-        <version>${rdf4j.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>org.eclipse.rdf4j</groupId>
-        <artifactId>rdf4j-queryparser-api</artifactId>
-        <version>${rdf4j.version}</version>
-      </dependency>
 
-      <!-- Amazon AWS S3 -->
-      <dependency>
-        <groupId>com.amazonaws</groupId>
-        <artifactId>aws-java-sdk-s3</artifactId>
-        <version>${aws-java-sdk-s3.version}</version>
-      </dependency>
-
-      <!-- MySQL JDBC connector -->
-      <dependency>
-        <groupId>mysql</groupId>
-        <artifactId>mysql-connector-java</artifactId>
-        <version>${mysql-connector-java.version}</version>
-      </dependency>
-
-      <!--
-            <dependency>
-                <groupId>com.ibm.sparktc</groupId>
-                <artifactId>spark-bench${scala.version.suffix}</artifactId>
-                <version>3.0.1_0.4.0-RELEASE</version>
-            </dependency>
--->
-            <!--
-      <dependency>
-        <groupId>org.apache.commons</groupId>
-        <artifactId>commons-rdf-jena</artifactId>
-        <version>${commons-rdf-jena.version}</version>
-      </dependency>
-            -->
       <dependency>
         <groupId>org.apache.jena</groupId>
         <artifactId>jena-commonsrdf</artifactId>
         <version>${jena.version}</version>
       </dependency>
 
-      <!-- Scala HTTP wrapper -->
-      <dependency>
-        <groupId>org.scalaj</groupId>
-        <artifactId>scalaj-http${scala.version.suffix}</artifactId>
-        <version>${scalaj-http.version}</version>
-      </dependency>
-
-<!-- JSQL parser -->
-      <!-- have to stick to 3.2 for now because Ontop does use 3.x and 4o
-      has some non-compatible changes -->
+      <!-- JSQL parser (transitive pin; version chosen by the RML/r2rml stack) -->
       <dependency>
         <groupId>com.github.jsqlparser</groupId>
         <artifactId>jsqlparser</artifactId>
         <version>${jsqlparser.version}</version>
       </dependency>
 
-
-      <!-- Packaging -->
-      <dependency>
-        <groupId>net.sansa-stack</groupId>
-        <artifactId>sansa-pkg-uberjar-cli_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>net.sansa-stack</groupId>
-        <artifactId>sansa-pkg-docker-cli_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>net.sansa-stack</groupId>
-        <artifactId>sansa-pkg-deb-cli_2.13</artifactId>
-        <version>${project.version}</version>
-      </dependency>
-      <!--
-            <dependency>
-                <groupId>net.sansa-stack</groupId>
-                <artifactId>sansa-pkg-rpm-cli_2.13</artifactId>
-                <version>${project.version}</version>
-                <type>rpm</type>
-    </dependency>
-  -->
 
     </dependencies>
   </dependencyManagement>
@@ -2696,7 +1977,7 @@
           <plugin>
             <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-gpg-plugin</artifactId>
-            <version>1.6</version>
+            <version>${maven-gpg-plugin.version}</version>
             <executions>
               <execution>
                 <id>sign-artifacts</id>
@@ -2796,12 +2077,6 @@
       </properties>
     </profile>
 
-    <profile>
-      <id>flink-provided</id>
-      <properties>
-        <flink.deps.scope>provided</flink.deps.scope>
-      </properties>
-    </profile>
 
     <!-- Should be used to create standalone distributions that can be
     deployed to Spark or Flink cluster -->
