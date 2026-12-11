@@ -134,8 +134,8 @@
     <!-- Our util projects (mainly maintained by Claus) -->
     <aksw.commons.version>0.9.13</aksw.commons.version>
     <jena.version>6.4.0-SNAPSHOT</jena.version>
-    <jenax.version>6.2.0-1-SNAPSHOT</jenax.version>
-    <rmltk.version>6.2.0-1-SNAPSHOT</rmltk.version>
+    <jenax.version>6.4.0-1-SNAPSHOT</jenax.version>
+    <rmltk.version>6.4.0-1-SNAPSHOT</rmltk.version>
 
 
     <ver.netty>4.2.19.Final</ver.netty>
